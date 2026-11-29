@@ -1,0 +1,35 @@
+P (11, 9, 31, 29, 1) (1, -3, 1, 1, 5)
+Q (9, 11, 29, 31, 1) (1, 5, 1, 1, -3)
+U (9, 11, 31, 29, -1) (-1, -1, 3, -5, -1)
+V (11, 9, 29, 31, -1) (-1, -1, -5, 3, -1)
+base gap coefficients: (1, 1, 1, 1, 1)
+base gap coefficients: (1, 2, 1, 2, 1)
+base gap coefficients: (1, 2, 1, 0, 1)
+base gap coefficients: (1, 0, 1, 2, 1)
+base gap coefficients: (1, 0, 1, 0, 1)
+PASS: 21 hyperplanes; 5 distinguished; 16 agreeing signs; all table values; positivity and join obstruction.
+[PASS Step 0] H_5 constructed: 21 pairwise distinct linear hyperplanes, essential of rank 5.
+[PASS Step 1] Full B_5 symmetry verified on all 3840 signed coordinate permutations.
+[PASS Step 2] Localization (H_5)_X has exactly 5 hyperplanes; all 5 forms strictly positive on 0 < x1 <= ... <= x5.
+[PASS Step 3] Basepoint x_0=(4,4,8,8,0) has outside margin 4 > 3 = ||delta||_1; all 4 witnesses p,q,u,v verified.
+[PASS Step 4] Separating-set inclusions and linear identity alpha_++ + alpha_-- = 2*y_5 = alpha_+- + alpha_-+ verified.
+
+ALL MINIMAL UNIVERSAL-PROOF CHECKS PASSED IN 0.054s (ZERO external data, ZERO enumeration)!
+[PASS 1/5] Saito criterion exact over Z[x1..x5]: 105 divisibilities, det(M) == -432 * Q(H_5), Zaslavsky = 2592.
+[PASS 2/5] Complete Gordan exhaustiveness tree verified: 32 orthants -> 2592 chambers + 9060 certified pruned branches partition all 2^21 sign vectors.
+[PASS 3/5] Optimized universal proof verified on ALL 2592/2592 chambers (P,Q cover Z; {U,V} = exact 2 MUBs; linear contradiction).
+[PASS 4/5] All 7 B_5-orbits (sum=2592) verified; RGF factorization fails on 7/7 orbits (confirming GMRS Remark 6.1/6.4).
+[PASS 5/5] All 7 orbit certificates in step5_optimized_universal_certificates.json verified.
+
+ALL 5 COMPLETE STANDALONE CHECKS PASSED IN 0.71s (Python stdlib ONLY, zero floats)!
+Both generated Lean data files reproduced byte-for-byte from the two extracted JSON inputs.
+[A] H5: 21 pairwise non-proportional forms, rank 5 (central, essential)
+[B] the 5 forms are in H5 (indices [4, 16, 18, 17, 15], orientations [1, -1, -1, 1, 1]); they are exactly the forms of H5 vanishing on X, and they have rank 3
+[C] each a_k has suffix sums S0 = 1 > 0 and S1..S4 >= 0, hence a_k >= x1 > 0 on the closed sector
+    (and on 20000 random integer points of the closed sector, ties included)
+[D] a1 + a4 = a2 + a3 = 2 x5 identically
+[E] alpha values of p, q, u, v are exactly those of the report; the four points lie on none of the 21 hyperplanes
+[E] on the 16 other hyperplanes p, q, u, v have the same signs; Neon's argument also checks: |c.P0| >= 10 there and ||w - P0||_1 = 5 < 10
+[F] for all 65536 sign patterns of the base on the other forms: S(P) u S(Q) is contained in S(U) and S(V); local parts {H1}, {H4}, {H0,H1,H3,H4}, {H0,H1,H2,H4}
+[G] (-a1) + (-a4) + a2 + a3 = 0 although each term is > 0 on a join: no join exists
+parts A-G: all checks passed (part H skipped)

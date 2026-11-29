@@ -1,0 +1,871 @@
+{
+  "theorem": "For EVERY base region B in R(H_5), the poset of regions P(H_5, B) is NOT a lattice.",
+  "universal_localization": "X = {y_1 = y_2, y_3 = y_4, y_5 = 0}, (H_5)_X = {H_0, H_++, H_+-, H_-+, H_--}",
+  "basepoint_on_X": [
+    4,
+    4,
+    8,
+    8,
+    0
+  ],
+  "universal_points_in_ordered_sector": {
+    "z_common_covered": [
+      4,
+      4,
+      8,
+      8,
+      1
+    ],
+    "p": [
+      4,
+      3,
+      8,
+      7,
+      1
+    ],
+    "q": [
+      4,
+      5,
+      8,
+      9,
+      1
+    ],
+    "u": [
+      4,
+      5,
+      8,
+      7,
+      -1
+    ],
+    "v": [
+      4,
+      3,
+      8,
+      9,
+      -1
+    ]
+  },
+  "verified_on_all_2592_chambers": true,
+  "exact_2_mubs_on_all_2592_chambers": true,
+  "orbit_certificates": [
+    {
+      "orbit_id": 1,
+      "B_mask": 1662303,
+      "B_witness": [
+        3,
+        7,
+        7,
+        3,
+        10
+      ],
+      "B_degree": 5,
+      "g_order": [
+        0,
+        3,
+        1,
+        2,
+        4
+      ],
+      "g_signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Z_common_covered_mask": 1825119,
+      "Z_witness": [
+        4,
+        8,
+        8,
+        4,
+        1
+      ],
+      "Z_rank_in_P_B": 3,
+      "P_mask": 1825247,
+      "P_witness": [
+        4,
+        8,
+        7,
+        3,
+        1
+      ],
+      "P_rank_in_P_B": 4,
+      "Q_mask": 1759583,
+      "Q_witness": [
+        4,
+        8,
+        9,
+        5,
+        1
+      ],
+      "Q_rank_in_P_B": 4,
+      "U_mask": 1743311,
+      "U_witness": [
+        4,
+        8,
+        7,
+        5,
+        -1
+      ],
+      "U_rank_in_P_B": 7,
+      "V_mask": 1760207,
+      "V_witness": [
+        4,
+        8,
+        9,
+        3,
+        -1
+      ],
+      "V_rank_in_P_B": 7,
+      "exact_minimal_upper_bounds_count": 2,
+      "linear_forms_oriented_pos_on_B": {
+        "alpha_0": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "alpha_++_in_S_P": [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "alpha_+-_not_in_S_U": [
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        "alpha_-+_not_in_S_V": [
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "alpha_--_in_S_Q": [
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      "hyperplane_indices": {
+        "H_0": 4,
+        "H_++": 7,
+        "H_+-": 9,
+        "H_-+": 14,
+        "H_--": 16
+      },
+      "contradiction_identity": "alpha_++ + alpha_-- == 2*alpha_0 == alpha_+- + alpha_-+"
+    },
+    {
+      "orbit_id": 2,
+      "B_mask": 1660255,
+      "B_witness": [
+        3,
+        5,
+        5,
+        5,
+        10
+      ],
+      "B_degree": 5,
+      "g_order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "g_signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Z_common_covered_mask": 1760607,
+      "Z_witness": [
+        4,
+        4,
+        8,
+        8,
+        1
+      ],
+      "Z_rank_in_P_B": 4,
+      "P_mask": 1761119,
+      "P_witness": [
+        4,
+        3,
+        8,
+        7,
+        1
+      ],
+      "P_rank_in_P_B": 5,
+      "Q_mask": 1744223,
+      "Q_witness": [
+        4,
+        5,
+        8,
+        9,
+        1
+      ],
+      "Q_rank_in_P_B": 5,
+      "U_mask": 1743695,
+      "U_witness": [
+        4,
+        5,
+        8,
+        7,
+        -1
+      ],
+      "U_rank_in_P_B": 8,
+      "V_mask": 1752911,
+      "V_witness": [
+        4,
+        3,
+        8,
+        9,
+        -1
+      ],
+      "V_rank_in_P_B": 8,
+      "exact_minimal_upper_bounds_count": 2,
+      "linear_forms_oriented_pos_on_B": {
+        "alpha_0": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "alpha_++_in_S_P": [
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        "alpha_+-_not_in_S_U": [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "alpha_-+_not_in_S_V": [
+          1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "alpha_--_in_S_Q": [
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      },
+      "hyperplane_indices": {
+        "H_0": 4,
+        "H_++": 9,
+        "H_+-": 13,
+        "H_-+": 10,
+        "H_--": 14
+      },
+      "contradiction_identity": "alpha_++ + alpha_-- == 2*alpha_0 == alpha_+- + alpha_-+"
+    },
+    {
+      "orbit_id": 3,
+      "B_mask": 1661279,
+      "B_witness": [
+        3,
+        10,
+        10,
+        3,
+        10
+      ],
+      "B_degree": 5,
+      "g_order": [
+        0,
+        3,
+        1,
+        2,
+        4
+      ],
+      "g_signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Z_common_covered_mask": 1825119,
+      "Z_witness": [
+        4,
+        8,
+        8,
+        4,
+        1
+      ],
+      "Z_rank_in_P_B": 2,
+      "P_mask": 1825247,
+      "P_witness": [
+        4,
+        8,
+        7,
+        3,
+        1
+      ],
+      "P_rank_in_P_B": 3,
+      "Q_mask": 1759583,
+      "Q_witness": [
+        4,
+        8,
+        9,
+        5,
+        1
+      ],
+      "Q_rank_in_P_B": 3,
+      "U_mask": 1743311,
+      "U_witness": [
+        4,
+        8,
+        7,
+        5,
+        -1
+      ],
+      "U_rank_in_P_B": 6,
+      "V_mask": 1760207,
+      "V_witness": [
+        4,
+        8,
+        9,
+        3,
+        -1
+      ],
+      "V_rank_in_P_B": 6,
+      "exact_minimal_upper_bounds_count": 2,
+      "linear_forms_oriented_pos_on_B": {
+        "alpha_0": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "alpha_++_in_S_P": [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "alpha_+-_not_in_S_U": [
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        "alpha_-+_not_in_S_V": [
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "alpha_--_in_S_Q": [
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      "hyperplane_indices": {
+        "H_0": 4,
+        "H_++": 7,
+        "H_+-": 9,
+        "H_-+": 14,
+        "H_--": 16
+      },
+      "contradiction_identity": "alpha_++ + alpha_-- == 2*alpha_0 == alpha_+- + alpha_-+"
+    },
+    {
+      "orbit_id": 4,
+      "B_mask": 1398111,
+      "B_witness": [
+        1,
+        1,
+        1,
+        1,
+        5
+      ],
+      "B_degree": 5,
+      "g_order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "g_signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Z_common_covered_mask": 1760607,
+      "Z_witness": [
+        4,
+        4,
+        8,
+        8,
+        1
+      ],
+      "Z_rank_in_P_B": 6,
+      "P_mask": 1761119,
+      "P_witness": [
+        4,
+        3,
+        8,
+        7,
+        1
+      ],
+      "P_rank_in_P_B": 7,
+      "Q_mask": 1744223,
+      "Q_witness": [
+        4,
+        5,
+        8,
+        9,
+        1
+      ],
+      "Q_rank_in_P_B": 7,
+      "U_mask": 1743695,
+      "U_witness": [
+        4,
+        5,
+        8,
+        7,
+        -1
+      ],
+      "U_rank_in_P_B": 10,
+      "V_mask": 1752911,
+      "V_witness": [
+        4,
+        3,
+        8,
+        9,
+        -1
+      ],
+      "V_rank_in_P_B": 10,
+      "exact_minimal_upper_bounds_count": 2,
+      "linear_forms_oriented_pos_on_B": {
+        "alpha_0": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "alpha_++_in_S_P": [
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        "alpha_+-_not_in_S_U": [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "alpha_-+_not_in_S_V": [
+          1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "alpha_--_in_S_Q": [
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      },
+      "hyperplane_indices": {
+        "H_0": 4,
+        "H_++": 9,
+        "H_+-": 13,
+        "H_-+": 10,
+        "H_--": 14
+      },
+      "contradiction_identity": "alpha_++ + alpha_-- == 2*alpha_0 == alpha_+- + alpha_-+"
+    },
+    {
+      "orbit_id": 5,
+      "B_mask": 1677791,
+      "B_witness": [
+        3,
+        10,
+        3,
+        3,
+        3
+      ],
+      "B_degree": 5,
+      "g_order": [
+        0,
+        2,
+        3,
+        4,
+        1
+      ],
+      "g_signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Z_common_covered_mask": 1824095,
+      "Z_witness": [
+        4,
+        1,
+        4,
+        8,
+        8
+      ],
+      "Z_rank_in_P_B": 5,
+      "P_mask": 1832287,
+      "P_witness": [
+        4,
+        1,
+        3,
+        8,
+        7
+      ],
+      "P_rank_in_P_B": 6,
+      "Q_mask": 1791327,
+      "Q_witness": [
+        4,
+        1,
+        5,
+        8,
+        9
+      ],
+      "Q_rank_in_P_B": 6,
+      "U_mask": 1733981,
+      "U_witness": [
+        4,
+        -1,
+        5,
+        8,
+        7
+      ],
+      "U_rank_in_P_B": 9,
+      "V_mask": 2061661,
+      "V_witness": [
+        4,
+        -1,
+        3,
+        8,
+        9
+      ],
+      "V_rank_in_P_B": 9,
+      "exact_minimal_upper_bounds_count": 2,
+      "linear_forms_oriented_pos_on_B": {
+        "alpha_0": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "alpha_++_in_S_P": [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "alpha_+-_not_in_S_U": [
+          -1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "alpha_-+_not_in_S_V": [
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "alpha_--_in_S_Q": [
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ]
+      },
+      "hyperplane_indices": {
+        "H_0": 1,
+        "H_++": 13,
+        "H_+-": 18,
+        "H_-+": 16,
+        "H_--": 15
+      },
+      "contradiction_identity": "alpha_++ + alpha_-- == 2*alpha_0 == alpha_+- + alpha_-+"
+    },
+    {
+      "orbit_id": 6,
+      "B_mask": 1695071,
+      "B_witness": [
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "B_degree": 7,
+      "g_order": [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      "g_signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Z_common_covered_mask": 1809759,
+      "Z_witness": [
+        4,
+        8,
+        4,
+        8,
+        1
+      ],
+      "Z_rank_in_P_B": 2,
+      "P_mask": 1817951,
+      "P_witness": [
+        4,
+        7,
+        3,
+        8,
+        1
+      ],
+      "P_rank_in_P_B": 3,
+      "Q_mask": 1808735,
+      "Q_witness": [
+        4,
+        9,
+        5,
+        8,
+        1
+      ],
+      "Q_rank_in_P_B": 3,
+      "U_mask": 1751375,
+      "U_witness": [
+        4,
+        7,
+        5,
+        8,
+        -1
+      ],
+      "U_rank_in_P_B": 6,
+      "V_mask": 1817039,
+      "V_witness": [
+        4,
+        9,
+        3,
+        8,
+        -1
+      ],
+      "V_rank_in_P_B": 6,
+      "exact_minimal_upper_bounds_count": 2,
+      "linear_forms_oriented_pos_on_B": {
+        "alpha_0": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "alpha_++_in_S_P": [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "alpha_+-_not_in_S_U": [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "alpha_-+_not_in_S_V": [
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "alpha_--_in_S_Q": [
+          1,
+          -1,
+          -1,
+          1,
+          1
+        ]
+      },
+      "hyperplane_indices": {
+        "H_0": 4,
+        "H_++": 13,
+        "H_+-": 7,
+        "H_-+": 16,
+        "H_--": 10
+      },
+      "contradiction_identity": "alpha_++ + alpha_-- == 2*alpha_0 == alpha_+- + alpha_-+"
+    },
+    {
+      "orbit_id": 7,
+      "B_mask": 1826143,
+      "B_witness": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "B_degree": 10,
+      "g_order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "g_signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "Z_common_covered_mask": 1760607,
+      "Z_witness": [
+        4,
+        4,
+        8,
+        8,
+        1
+      ],
+      "Z_rank_in_P_B": 1,
+      "P_mask": 1761119,
+      "P_witness": [
+        4,
+        3,
+        8,
+        7,
+        1
+      ],
+      "P_rank_in_P_B": 2,
+      "Q_mask": 1744223,
+      "Q_witness": [
+        4,
+        5,
+        8,
+        9,
+        1
+      ],
+      "Q_rank_in_P_B": 2,
+      "U_mask": 1743695,
+      "U_witness": [
+        4,
+        5,
+        8,
+        7,
+        -1
+      ],
+      "U_rank_in_P_B": 5,
+      "V_mask": 1752911,
+      "V_witness": [
+        4,
+        3,
+        8,
+        9,
+        -1
+      ],
+      "V_rank_in_P_B": 5,
+      "exact_minimal_upper_bounds_count": 2,
+      "linear_forms_oriented_pos_on_B": {
+        "alpha_0": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "alpha_++_in_S_P": [
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        "alpha_+-_not_in_S_U": [
+          -1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "alpha_-+_not_in_S_V": [
+          1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "alpha_--_in_S_Q": [
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      },
+      "hyperplane_indices": {
+        "H_0": 4,
+        "H_++": 9,
+        "H_+-": 13,
+        "H_-+": 10,
+        "H_--": 14
+      },
+      "contradiction_identity": "alpha_++ + alpha_-- == 2*alpha_0 == alpha_+- + alpha_-+"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+# Toolchain: Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+# leanchecker (replay of the declarations of each module in a fresh kernel)
+H5.Defs : exit 0
+H5.SignCells : exit 0
+H5.Forms : exit 0
+H5.Symmetry : exit 0
+H5.Arrangement : exit 0
+H5.Saito : exit 0
+H5.FreenessData : exit 0
+H5.Freeness : exit 0
+H5.Sanity : exit 0
+H5.ProofA.Checkers : exit 0
+H5.ProofA.Certificates : exit 0
+H5.ProofA.Combinatorics : exit 0
+H5.ProofA.Main : exit 0
+H5.ProofB.Universal : exit 0
+H5.ProofB.Main : exit 0
+H5.Main : exit 0
+H5.Audit : exit 0
+
+# leanchecker-paranoid (replay of the declarations of each module in a fresh kernel)
+H5.Defs : exit 0
+H5.SignCells : exit 0
+H5.Forms : exit 0
+H5.Symmetry : exit 0
+H5.Arrangement : exit 0
+H5.Saito : exit 0
+H5.FreenessData : exit 0
+H5.Freeness : exit 0
+H5.Sanity : exit 0
+H5.ProofA.Checkers : exit 0
+H5.ProofA.Certificates : exit 0
+H5.ProofA.Combinatorics : exit 0
+H5.ProofA.Main : exit 0
+H5.ProofB.Universal : exit 0
+H5.ProofB.Main : exit 0
+H5.Main : exit 0
+H5.Audit : exit 0
+
+# nanoda_bin (independent type checker written in Rust)
+
+## export of the closure of: bez_question_negative H5_counterexample (environment of module H5.ProofA.Main)
+export: 3463990 lines, 177M, sha256 0a5873471ec03ce6…
+axiom declarations in the export: 3
+### nanoda, permissive mode (strict: any axiom other than propext, Classical.choice, Quot.sound is a fatal error)
+Checked 32186 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+
+real	0m22.967s
+user	0m21.948s
+sys	0m0.786s
+### nanoda, strict mode (strict: any axiom other than propext, Classical.choice, Quot.sound is a fatal error)
+Checked 32186 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+
+real	0m24.955s
+user	0m23.932s
+sys	0m0.737s
+
+## export of the closure of: bez_question_negative_universal H5_counterexample_universal (environment of module H5.ProofB.Main)
+export: 3439760 lines, 176M, sha256 a8a077bdfeb8d3ab…
+axiom declarations in the export: 3
+### nanoda, permissive mode (strict: any axiom other than propext, Classical.choice, Quot.sound is a fatal error)
+Checked 32090 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+
+real	0m20.962s
+user	0m20.162s
+sys	0m0.701s
+### nanoda, strict mode (strict: any axiom other than propext, Classical.choice, Quot.sound is a fatal error)
+Checked 32090 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+
+real	0m20.571s
+user	0m19.766s
+sys	0m0.621s
+
+# lean4lean (attempt)
+lean4lean found a problem in H5.Defs:
+failed to read file '[project]/lean/.lake/build/lib/lean/H5/Defs.olean', incompatible header
+(lean4lean is not counted among the external checks: see message above)
+
+EXTERNAL CHECKS: ALL PASSED

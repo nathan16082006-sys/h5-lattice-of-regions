@@ -1,0 +1,10 @@
+[A] H5: 21 pairwise non-proportional forms, rank 5 (central, essential)
+[B] the 5 forms are in H5 (indices [4, 16, 18, 17, 15], orientations [1, -1, -1, 1, 1]); they are exactly the forms of H5 vanishing on X, and they have rank 3
+[C] each a_k has suffix sums S0 = 1 > 0 and S1..S4 >= 0, hence a_k >= x1 > 0 on the closed sector
+    (and on 20000 random integer points of the closed sector, ties included)
+[D] a1 + a4 = a2 + a3 = 2 x5 identically
+[E] alpha values of p, q, u, v are exactly those of the report; the four points lie on none of the 21 hyperplanes
+[E] on the 16 other hyperplanes p, q, u, v have the same signs; Neon's argument also checks: |c.P0| >= 10 there and ||w - P0||_1 = 5 < 10
+[F] for all 65536 sign patterns of the base on the other forms: S(P) u S(Q) is contained in S(U) and S(V); local parts {H1}, {H4}, {H0,H1,H3,H4}, {H0,H1,H2,H4}
+[G] (-a1) + (-a4) + a2 + a3 = 0 although each term is > 0 on a join: no join exists
+parts A-G: all checks passed (part H skipped)

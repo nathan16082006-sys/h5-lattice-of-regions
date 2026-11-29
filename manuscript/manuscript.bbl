@@ -1,0 +1,38 @@
+\begin{thebibliography}{1}
+
+\bibitem{BCRSW}
+Gwyn Bellamy, Alastair Craw, Steven Rayan, Travis Schedler, and Hartmut Weiss.
+\newblock All 81 crepant resolutions of a finite quotient singularity are
+  hyperpolygon spaces.
+\newblock {\em Journal of Algebraic Geometry}, 33(4):757--793, 2024.
+
+\bibitem{BEZ}
+Anders Bj{\"o}rner, Paul~H. Edelman, and G{\"u}nter~M. Ziegler.
+\newblock Hyperplane arrangements with a lattice of regions.
+\newblock {\em Discrete \& Computational Geometry}, 5:263--288, 1990.
+
+\bibitem{DHMP}
+Aram Dermenjian, Christophe Hohlweg, Thomas McConville, and Vincent Pilaud.
+\newblock The facial weak order on hyperplane arrangements.
+\newblock {\em Discrete \& Computational Geometry}, 67(1):166--202, 2022.
+
+\bibitem{ER}
+Paul~H. Edelman and Victor Reiner.
+\newblock A counterexample to {Orlik}'s conjecture.
+\newblock {\em Proceedings of the American Mathematical Society},
+  118(3):927--929, 1993.
+
+\bibitem{GMRS}
+Lorenzo Giordani, Paul M{\"u}cksch, Gerhard R{\"o}hrle, and Johannes Schmitt.
+\newblock Hyperpolygonal arrangements.
+\newblock {\em Glasgow Mathematical Journal}, 68(1):134--146, 2026.
+\newblock Published online 14 July 2025.
+
+\bibitem{Reading}
+Nathan Reading.
+\newblock Lattice theory of the poset of regions.
+\newblock In George Gr{\"a}tzer and Friedrich Wehrung, editors, {\em Lattice
+  Theory: Special Topics and Applications}, volume~2, pages 399--487. Springer,
+  2016.
+
+\end{thebibliography}

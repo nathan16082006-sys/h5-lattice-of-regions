@@ -1,0 +1,83 @@
+⚠ [18250/18271] Built H5.Defs (3.7s)
+warning: H5/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18271] Ran H5.Defs:irArts
+warning: H5/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18271] Built H5.SignCells (4.0s)
+✔ [18254/18271] Built H5.Forms (3.0s)
+⚠ [18256/18271] Built H5.Saito (5.4s)
+warning: H5/Saito.lean:36:46: `MvPolynomial.coeff_X'` has been deprecated: Use `MvPolynomial.coeff_X` instead
+
+Hint: Replace the deprecated name:
+  coeff_X'̵
+warning: H5/Saito.lean:130:52: `Derivation.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (Type u_3)} {inst : FunLike F α β} {inst_1 : Add β}
+    {inst_2 : Add F} [self : IsAddApply F] (f g : F) (x : α), (f + g) x = f x + g x
+instead of
+  ∀ {R : Type u_1} {A : Type u_2} {M : Type u_4} [inst : CommSemiring R] [inst_1 : CommSemiring A]
+    [inst_2 : AddCommMonoid M] [inst_3 : Algebra R A] [inst_4 : Module A M] [inst_5 : Module R M]
+    {D1 D2 : Derivation R A M} (a : A), (D1 + D2) a = D1 a + D2 a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: H5/Saito.lean:130:74: `Derivation.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {M : Type u_1} {F : Type u_2} {α : outParam (Type u_3)} {β : outParam (Type u_4)} {inst : FunLike F α β}
+    {inst_1 : SMul M β} {inst_2 : SMul M F} [self : IsSMulApply M F] (f : F) (n : M) (x : α), (n • f) x = n • f x
+instead of
+  ∀ {R : Type u_1} {A : Type u_2} {M : Type u_4} [inst : CommSemiring R] [inst_1 : CommSemiring A]
+    [inst_2 : AddCommMonoid M] [inst_3 : Algebra R A] [inst_4 : Module A M] [inst_5 : Module R M] (a : A) {S : Type u_5}
+    [inst_6 : Monoid S] [inst_7 : DistribMulAction S M] [inst_8 : SMulCommClass R S M] [inst_9 : SMulCommClass S A M]
+    (r : S) (D : Derivation R A M), (r • D) a = r • D a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+⚠ [18258/18271] Built H5.Symmetry (3.9s)
+warning: H5/Symmetry.lean:143:31: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [18260/18271] Built H5.Arrangement (4.9s)
+✔ [18262/18271] Built H5.ProofB.Universal (4.8s)
+✔ [18264/18271] Built H5.FreenessData (5.9s)
+⚠ [18266/18271] Built H5.Freeness (18s)
+warning: H5/Freeness.lean:81:79: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: H5/Freeness.lean:100:6: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [quot, quad, polyOfTerms, quotTerms0, quotTerms1, quotTerms2, quotTerms3, List.map_cons,
+    List.map_nil, List.sum_cons, List.sum_nil, Fin.sum_univ_succ, Fin.sum_univ_zero, thetaTbl, pairA, pairB,
+    Matrix.cons_val_zero, Matrix.cons_val_succ, Fin.succ_zero_eq_one, Fin.succ_one_eq_two, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H5/Freeness.lean:114:38: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H5/Freeness.lean:152:45: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [18268/18271] Built H5.Sanity (4.2s)
+warning: H5/Sanity.lean:50:63: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: H5/Sanity.lean:135:28: This simp argument is unused:
+  Fin.sum_univ_five
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H5.coef_coordIdx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18270/18271] Built H5.ProofB.Main (3.8s)
+Build completed successfully (18271 jobs).

@@ -1,0 +1,145 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,caption}
+\captionsetup{font=small,hypcap=false}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\usepackage[margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Hh}{\mathcal H}
+\newcommand{\Aa}{\mathcal A}
+\newcommand{\R}{\mathbb R}
+\newcommand{\SB}{S_B}
+\title{A Free Hyperplane Arrangement with No Lattice of Regions}
+\author{} % Authorship and affiliations to be determined before submission.
+\date{Research Preview --- 29 November 2026 \textbullet{} not peer reviewed}
+\begin{document}
+\maketitle
+\begin{abstract}
+Björner, Edelman and Ziegler asked in 1990 whether every free real hyperplane arrangement admits a base region for which the poset of regions is a lattice. We give a negative answer using the rank-five hyperpolygonal arrangement, whose freeness was established by Edelman and Reiner in 1993. For an arbitrary base region, signed permutations reduce the problem to a fixed configuration of five defining forms. Four explicit points then determine two regions with common upper bounds but no least upper bound. The obstruction is elementary and requires no enumeration of regions.
+\end{abstract}
+
+\section{Introduction}
+Let $\Aa$ be a finite central arrangement of real hyperplanes in $\R^d$. Its regions are the connected components of $\R^d\setminus\bigcup_{H\in\Aa}H$. Given a base region $B$, write $\SB(R)$ for the set of hyperplanes separating a region $R$ from $B$. The poset of regions $P(\Aa,B)$ is defined by
+\[
+ R\le_B R'\quad\Longleftrightarrow\quad \SB(R)\subseteq\SB(R').
+\]
+For any choice of nonzero defining forms, their signs are constant on each region, and each nonempty sign cell is an intersection of open half-spaces, hence convex. Thus the regions are precisely the nonempty sign cells, and the separation sets distinguish them.
+
+Björner, Edelman and Ziegler proved that a supersolvable arrangement has a base region for which this poset is a lattice \cite[Theorem~4.6]{BEZ}. On p.~277 they ask whether the conclusion extends to free arrangements, noting that it holds in dimensions at most three and suggesting that it fails in sufficiently high dimension. We establish the following.
+
+\begin{theorem}\label{thm:main}
+The hyperpolygonal arrangement $\Hh_5$ in $\R^5$ is essential and free, but $P(\Hh_5,B)$ is not a lattice for any base region $B$.
+\end{theorem}
+
+The arrangement in Theorem~\ref{thm:main} is not new: it is the counterexample of Edelman and Reiner to Orlik's conjecture on restrictions of free arrangements \cite{ER}. The assertion here concerns its region orders, not its freeness or its intersection lattice. The literature searches undertaken for this project located no prior statement of this result; its priority has not been confirmed by a human specialist.
+
+\section{The arrangement and its freeness}
+We use the notation of Giordani, Mücksch, Röhrle and Schmitt \cite[Definition~1.1]{GMRS}. In coordinates $x_1,\ldots,x_5$, set
+\begin{equation}\label{eq:arr}
+ \begin{aligned}
+ \Hh_5={}&\{\ker x_i:1\le i\le5\}\\
+ &\cup\{\ker(x_1+\varepsilon_2x_2+\cdots+\varepsilon_5x_5):\varepsilon_2,\ldots,\varepsilon_5\in\{-1,1\}\}.
+ \end{aligned}
+\end{equation}
+Here $x_i$ also denotes the corresponding coordinate functional. The sixteen forms in the second set have distinct kernels, since they are normalized by their first coefficient; none is a coordinate form. The five coordinate hyperplanes show that the arrangement is essential.
+
+Recall that an arrangement is free if, for $S=\R[x_1,\ldots,x_d]$ and a defining form $\alpha_H$ for each hyperplane $H$, the module of logarithmic derivations
+\[
+ D(\Aa)=\{\theta\in\operatorname{Der}_{\R}(S):
+             \theta(\alpha_H)\in\alpha_H S\ \text{for all }H\in\Aa\}
+\]
+is a free $S$-module. The arrangement \eqref{eq:arr} is exactly the real arrangement of 21 hyperplanes proved free by Edelman and Reiner \cite[p.~927, \S I]{ER}; see also \cite[Theorem~1.2(iv)]{GMRS}. This supplies the freeness assertion in Theorem~\ref{thm:main}. Its known number of regions, $2592$, is recorded in \cite[\S3.3, proof of Proposition~3.8]{BCRSW}; it is not needed below.
+
+\section{A uniform obstruction to joins}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+It remains to show that no base region yields a lattice. Signed permutations of the coordinates preserve $\Hh_5$: they permute the coordinate hyperplanes and the kernels of the forms with all coefficients in $\{-1,1\}$. Every such symmetry $g$ satisfies $\SB(R)=g^{-1}S_{gB}(gR)$, so it induces an isomorphism of the corresponding region posets. Choose a point $b$ in an arbitrary base region $B$. Its coordinates are nonzero. After applying a signed permutation we may assume that
+\[
+ 0<b_1\le b_2\le b_3\le b_4\le b_5.
+\]
+No assumption about distinct coordinates is needed.
+
+For $y\in\R^5$, put $a=y_2-y_1$, $c=y_4-y_3$ and $t=y_5$. Consider the five defining forms
+\begin{align*}
+ \alpha_0(y)&=t, &\alpha_1(y)&=t+a+c, &\alpha_2(y)&=t+a-c,\\
+ &&\alpha_3(y)&=t-a+c, &\alpha_4(y)&=t-a-c.
+\end{align*}
+Write $H_i=\ker\alpha_i$ and $\mathcal F=\{H_0,\ldots,H_4\}$. These are five distinct hyperplanes of $\Hh_5$. At $b$ the quantities $a,c$ are nonnegative and
+\[
+ t-a-c=b_1+(b_3-b_2)+(b_5-b_4)>0.
+\]
+Consequently all five forms are positive on $B$.
+
+We next construct four regions that agree on all hyperplanes outside $\mathcal F$. Let $z=(10,10,30,30,0)$. Precisely the hyperplanes in $\mathcal F$ contain $z$. Indeed, among coordinate forms only $x_5$ vanishes there; a signed form with coefficients $\varepsilon_i=\pm1$ has value
+\[
+ 10(\varepsilon_1+\varepsilon_2)+30(\varepsilon_3+\varepsilon_4).
+\]
+This is zero exactly when both parenthesized sums are zero, giving the other four hyperplanes of $\mathcal F$ (up to overall sign). Every remaining defining form in \eqref{eq:arr} has absolute value at least $10$ at $z$: for the signed forms a nonzero value is a nonzero multiple of $20$. All coefficients have absolute value at most one. Hence for any perturbation $\delta$ with $\|\delta\|_1<10$, each of these remaining forms has the same strict sign at $z+\delta$ as at $z$.
+
+Take the four points in Table~\ref{tab:witnesses}. Each differs from $z$ by a vector of $\ell^1$-norm $5$. The table gives their values on the five remaining forms, all nonzero. The points therefore belong to regions $P,Q,U,V$, respectively, which agree on the signs of all sixteen hyperplanes outside $\mathcal F$.
+
+\begin{center}
+\begin{minipage}{\linewidth}\centering
+\centering
+\begin{tabular}{@{}clrrrrr@{}}
+\toprule
+Region & Point & $\alpha_0$ & $\alpha_1$ & $\alpha_2$ & $\alpha_3$ & $\alpha_4$\\
+\midrule
+$P$ & $(11,9,31,29,1)$  & $1$ & $-3$ & $1$ & $1$ & $5$\\
+$Q$ & $(9,11,29,31,1)$  & $1$ & $5$ & $1$ & $1$ & $-3$\\
+$U$ & $(9,11,31,29,-1)$ & $-1$ & $-1$ & $3$ & $-5$ & $-1$\\
+$V$ & $(11,9,29,31,-1)$ & $-1$ & $-1$ & $-5$ & $3$ & $-1$\\
+\bottomrule
+\end{tabular}
+\captionof{table}{Four witnesses and their evaluations on the distinguished forms.}
+\label{tab:witnesses}
+\end{minipage}
+\end{center}
+
+Let $S_0$ denote their common separation set from $B$ outside $\mathcal F$. Since the five distinguished forms are positive on $B$, the table gives
+\begin{align*}
+ \SB(P)&=S_0\cup\{H_1\}, & \SB(Q)&=S_0\cup\{H_4\},\\
+ \SB(U)&=S_0\cup\{H_0,H_1,H_3,H_4\}, &
+ \SB(V)&=S_0\cup\{H_0,H_1,H_2,H_4\}.
+\end{align*}
+Thus both $U$ and $V$ are upper bounds of $P$ and $Q$. If the join $J=P\vee Q$ existed, it would satisfy
+\[
+ \SB(P)\cup\SB(Q)\subseteq\SB(J)\subseteq\SB(U)\cap\SB(V).
+\]
+In particular, $H_1,H_4$ would belong to $\SB(J)$, whereas $H_2,H_3$ would not. For any $y\in J$, this forces $\alpha_1(y),\alpha_4(y)<0$ and $\alpha_2(y),\alpha_3(y)>0$. But the identity
+\[
+ \alpha_1+\alpha_4=2\alpha_0=\alpha_2+\alpha_3
+\]
+makes these four strict inequalities incompatible. Therefore $P\vee Q$ does not exist. Since the original base region was arbitrary, the assertion follows.
+\end{proof}
+
+\section{Remarks}
+The rank-generating polynomial $\sum_R q^{|\SB(R)|}$ of the region poset is a different invariant. For a free arrangement with exponents $e_i$, the proposed factorization is $\prod_i(1+q+\cdots+q^{e_i})$. Its failure for $\Hh_5$ is recorded in \cite[Remark~6.1]{GMRS}. That failure does not imply Theorem~\ref{thm:main}: already \cite[p.~277]{BEZ} records Terao's counterexample to the factorization conjecture among simplicial arrangements, for which the region posets are lattices by \cite[Theorem~3.4]{BEZ}. The nonexistence of a join proved above is a separate assertion.
+
+By the existence of simplicial regions and \cite[Theorem~3.2 and p.~277]{BEZ}, arrangements of rank at most three admit a lattice of regions for some base. Hence the least possible rank of a free counterexample is either four or five. We make no claim of minimality.
+
+\paragraph{Geometric interpretation.}
+The five distinguished hyperplanes form the localization at the rank-three flat
+\[
+ X=\{y_1=y_2,\ y_3=y_4,\ y_5=0\}.
+\]
+In the quotient by $X$, the base region of this localization is the cone $t>|a|+|c|$, whose section at $t=1$ is a quadrilateral. It is not simplicial. The region poset of a localization, with the induced base, occurs as a facial interval of the original region poset: fix the signs outside the localization at a generic point of $X$ and perturb in the quotient. This is the classical facial-interval mechanism (see \cite[Example~3.3]{BEZ}, \cite[Lemma~9-1.25, for codimension two]{Reading}, and \cite{DHMP}). An interval of a lattice is a lattice, and a lattice of regions of an essential arrangement must have a simplicial base \cite[Theorem~3.1]{BEZ}. Thus the same obstruction can be understood geometrically through a rank-three localization. This remark uses established principles; the direct proof above does not rely on them.
+
+\section{Formal verification}
+The supplementary Lean~4 development contains two proofs of the assertion
+that there exists an essential central free arrangement in $\R^5$ with a nonempty set of regions, such that $P(\Aa,B)$ is not a lattice for any base region $B$. The declarations \texttt{bez\_question\_negative} and
+\texttt{bez\_question\_negative\_universal} have syntactically identical Lean types, as checked in the development. The witness-specific theorems \texttt{H5\_counterexample} and \texttt{H5\_counterexample\_universal} use $\Hh_5$.
+
+Proof~A treats seven realizable base-sign cases in the sorted sector, excluding the other 57 by exact integer infeasibility certificates and establishing a missing join in each case. Proof~B formalizes the uniform argument in Section~3 with the very same four points, without chamber enumeration or the certificates of Proof~A. Its combinatorial part uses only hand-written finite data. Both proofs share the definitions, geometric chamber/sign-cell correspondence, separation order, signed-permutation reduction, arrangement and essentiality, and the proof of freeness over $\R$ via the sufficient direction of Saito's criterion. The dependency audit records 168 shared project constants, with 63 specific to A and 38 to B; neither theorem depends on the other's proof-specific modules. The independence is therefore combinatorial, not a second formal proof of freeness or of the geometric infrastructure.
+
+The supplied logs record clean builds with Lean and Mathlib~4.36.0, a successful build of B without A, and only the standard axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound} for both main theorems. The static audit reports no admitted proofs, added axioms or kernel-bypassing computation. Both \texttt{leanchecker} and \texttt{leanchecker-paranoid} replayed all 17 listed project modules successfully. Independently, \texttt{nanoda} checked the exported dependency closures of the existential and witness-specific theorems for A (32,186 declarations) and B (32,090 declarations), in permissive and strict axiom-whitelist modes, with no type-checking errors. Each run reported one axiom pretty-printing diagnostic. The attempted \texttt{lean4lean} check could not read the toolchain's \texttt{.olean} header and is not counted as a successful check. These are results recorded in the supplied certification logs; the clean builds, axiom and dependency reports, \texttt{leanchecker} replays and \texttt{nanoda} checks were rerun with the same results when this research preview was prepared (see the supplement); the mutation tests were not rerun. Formal checking does not establish priority or by itself verify that the definitions express the intended mathematical question.
+
+\newpage
+\paragraph{Research provenance and disclosure.}
+\emph{AI-driven mathematical research supervised by Nathan Bellavia.} The mathematical, algorithmic, bibliographic and drafting work was carried out by AI agents under human supervision. GPT-6.2 Astra identified the counterexample and initial certificates; GPT-6.2 Sol independently audited the mathematics and literature; Gemini 4 Neon independently verified the result, developed the uniform proof and its geometric interpretation; Claude Opus 5.5 formalized both proofs and conducted the formal checks; GPT-6.2 coordination sessions reconciled the reports, checked the evidence and prepared and consolidated the manuscript. Nathan Bellavia conceived, directed and supervised the experiment, defined its methodology, organized its research and audit phases, and coordinated the agents. The accompanying contribution statement gives further details. No AI agent is presented as an accountable author. Human specialist review, final authorship and editorial arrangements remain pending.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

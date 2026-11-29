@@ -1,0 +1,3 @@
+det at (1,1,1,1,1) = -524880 ; det/Q ratios at sample points: {Fraction(432, 1)}
+Both generated Lean data files reproduced byte-for-byte from certificate-input/h5-data.zip
+exit=0

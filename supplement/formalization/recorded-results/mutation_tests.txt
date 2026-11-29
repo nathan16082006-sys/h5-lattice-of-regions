@@ -1,0 +1,66 @@
+A1_sector_certificate_weight: first proof REJECTED, second proof builds  [expected A rejected, B builds] OK
+    A: error: H5/ProofA/Combinatorics.lean:28:2: Tactic `decide` proved that the proposition
+    A: error: build failed
+A2_nojoin_orientation: first proof REJECTED, second proof builds  [expected A rejected, B builds] OK
+    A: error: H5/ProofA/Combinatorics.lean:23:61: Tactic `decide` proved that the proposition
+    A: error: build failed
+A3_nojoin_upper_bound_moved: first proof REJECTED, second proof builds  [expected A rejected, B builds] OK
+    A: error: H5/ProofA/Combinatorics.lean:23:61: Tactic `decide` proved that the proposition
+    A: error: build failed
+A4_sector_coverage: first proof REJECTED, second proof builds  [expected A rejected, B builds] OK
+    A: error: H5/ProofA/Combinatorics.lean:28:2: Tactic `decide` proved that the proposition
+    A: error: build failed
+S1_hyperplane_x4_replaced_by_x3+x4: first proof REJECTED, second proof REJECTED  [expected A rejected, B rejected] OK
+    A: error: H5/Symmetry.lean:74:64: Tactic `decide` proved that the proposition
+    A: error: H5/Symmetry.lean:80:2: Tactic `decide` proved that the proposition
+    A: error: build failed
+    B: error: H5/Symmetry.lean:74:64: Tactic `decide` proved that the proposition
+    B: error: H5/Symmetry.lean:80:2: Tactic `decide` proved that the proposition
+    B: error: build failed
+S2_freeness_quotient_coefficient: first proof REJECTED, second proof REJECTED  [expected A rejected, B rejected] OK
+    A: error: H5/Freeness.lean:97:2: unsolved goals
+    A: error: build failed
+    B: error: H5/Freeness.lean:97:2: unsolved goals
+    B: error: build failed
+S3_freeness_derivation_coefficient: first proof REJECTED, second proof REJECTED  [expected A rejected, B rejected] OK
+    A: error: H5/Freeness.lean:97:2: unsolved goals
+    A: error: H5/Freeness.lean:181:2: unsolved goals
+    A: error: build failed
+    B: error: H5/Freeness.lean:97:2: unsolved goals
+    B: error: H5/Freeness.lean:181:2: unsolved goals
+    B: error: build failed
+S4_open_sector_bound_weakened: first proof REJECTED, second proof REJECTED  [expected A rejected, B rejected] OK
+    A: error: H5/Symmetry.lean:183:9: Application type mismatch: The argument
+    A: error: H5/ProofA/Checkers.lean:229:27: Invalid field `le`: The environment does not contain `Or.le`, so it is not possible to project the field `le` from an expression
+    A: error: H5/ProofA/Checkers.lean:220:41: unsolved goals
+    B: error: H5/Symmetry.lean:183:9: Application type mismatch: The argument
+    B: error: build failed
+B1_witness_q_on_hyperplane_x5: first proof builds, second proof REJECTED  [expected A builds, B rejected] OK
+    B: error: H5/ProofB/Universal.lean:158:2: Tactic `decide` proved that the proposition
+    B: error: H5/ProofB/Universal.lean:166:2: Tactic `decide` proved that the proposition
+    B: error: build failed
+B2_witness_p_not_separated_by_H1: first proof builds, second proof REJECTED  [expected A builds, B rejected] OK
+    B: error: H5/ProofB/Universal.lean:166:2: Tactic `decide` proved that the proposition
+    B: error: H5/ProofB/Universal.lean:217:43: Tactic `decide` proved that the proposition
+    B: error: H5/ProofB/Universal.lean:236:23: Tactic `decide` proved that the proposition
+B3_witness_u_no_longer_upper_bound: first proof builds, second proof REJECTED  [expected A builds, B rejected] OK
+    B: error: H5/ProofB/Universal.lean:166:2: Tactic `decide` proved that the proposition
+    B: error: H5/ProofB/Universal.lean:211:41: Tactic `decide` proved that the proposition
+    B: error: H5/ProofB/Universal.lean:246:25: Tactic `decide` proved that the proposition
+B4_witness_v_moved_along_X: first proof builds, second proof REJECTED  [expected A builds, B rejected] OK
+    B: error: H5/ProofB/Universal.lean:182:2: Tactic `decide` proved that the proposition
+    B: error: build failed
+B5_membership_index: first proof builds, second proof REJECTED  [expected A builds, B rejected] OK
+    B: error: H5/ProofB/Universal.lean:79:73: Tactic `decide` proved that the proposition
+    B: error: H5/ProofB/Universal.lean:108:2: Tactic `decide` proved that the proposition
+    B: error: H5/ProofB/Universal.lean:182:2: Tactic `decide` proved that the proposition
+B6_alpha3_replaced_by_other_form_of_H5: first proof builds, second proof REJECTED  [expected A builds, B rejected] OK
+    B: error: H5/ProofB/Universal.lean:64:51: unsolved goals
+    B: error: H5/ProofB/Universal.lean:108:2: Tactic `decide` proved that the proposition
+    B: error: H5/ProofB/Universal.lean:166:2: Tactic `decide` proved that the proposition
+ALL AS EXPECTED
+
+real	6m19.539s
+user	6m46.679s
+sys	1m56.834s
+EXIT 0

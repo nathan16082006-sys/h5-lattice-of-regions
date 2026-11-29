@@ -1,0 +1,50 @@
+18 Lean files scanned
+meta-programming 'elab' in H5/Audit.lean:72 -> audit file, allowed
+set_option maxHeartbeats 4000000 in H5/Freeness.lean:91 -> harmless (budget/output)
+set_option maxHeartbeats 4000000 in H5/Freeness.lean:175 -> harmless (budget/output)
+meta-programming 'elab' in H5/Main.lean:26 -> audit file, allowed
+forbidden mechanisms: none
+import closure of H5.ProofA.Main (13 project modules; external: Mathlib):
+  H5.Arrangement
+  H5.Defs
+  H5.Forms
+  H5.Freeness
+  H5.FreenessData
+  H5.ProofA.Certificates
+  H5.ProofA.Checkers
+  H5.ProofA.Combinatorics
+  H5.ProofA.Main
+  H5.Saito
+  H5.Sanity
+  H5.SignCells
+  H5.Symmetry
+import closure of H5.ProofB.Main (11 project modules; external: Mathlib):
+  H5.Arrangement
+  H5.Defs
+  H5.Forms
+  H5.Freeness
+  H5.FreenessData
+  H5.ProofB.Main
+  H5.ProofB.Universal
+  H5.Saito
+  H5.Sanity
+  H5.SignCells
+  H5.Symmetry
+import closure of H5.Main (16 project modules; external: Mathlib):
+  H5.Arrangement
+  H5.Defs
+  H5.Forms
+  H5.Freeness
+  H5.FreenessData
+  H5.Main
+  H5.ProofA.Certificates
+  H5.ProofA.Checkers
+  H5.ProofA.Combinatorics
+  H5.ProofA.Main
+  H5.ProofB.Main
+  H5.ProofB.Universal
+  H5.Saito
+  H5.Sanity
+  H5.SignCells
+  H5.Symmetry
+H5.ProofB.Main imports no H5.ProofA module: PASS

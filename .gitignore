@@ -1,0 +1,15 @@
+# LaTeX build products (manuscript.bbl and manuscript.pdf are tracked deliberately)
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.blg
+manuscript/*.toc
+# Lean / Lake build output and Python caches
+.lake/
+**/.lake/
+**/replayed-results/
+__pycache__/
+*.pyc
+# Editor / OS noise
+.DS_Store
+*.swp

@@ -1,0 +1,385 @@
+⚠ [18250/18286] Built H5.Defs (4.8s)
+warning: H5/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18286] Ran H5.Defs:irArts
+warning: H5/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18286] Built H5.SignCells (5.0s)
+✔ [18254/18286] Built H5.Forms (4.9s)
+⚠ [18256/18286] Built H5.Saito (5.9s)
+warning: H5/Saito.lean:36:46: `MvPolynomial.coeff_X'` has been deprecated: Use `MvPolynomial.coeff_X` instead
+
+Hint: Replace the deprecated name:
+  coeff_X'̵
+warning: H5/Saito.lean:130:52: `Derivation.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (Type u_3)} {inst : FunLike F α β} {inst_1 : Add β}
+    {inst_2 : Add F} [self : IsAddApply F] (f g : F) (x : α), (f + g) x = f x + g x
+instead of
+  ∀ {R : Type u_1} {A : Type u_2} {M : Type u_4} [inst : CommSemiring R] [inst_1 : CommSemiring A]
+    [inst_2 : AddCommMonoid M] [inst_3 : Algebra R A] [inst_4 : Module A M] [inst_5 : Module R M]
+    {D1 D2 : Derivation R A M} (a : A), (D1 + D2) a = D1 a + D2 a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: H5/Saito.lean:130:74: `Derivation.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {M : Type u_1} {F : Type u_2} {α : outParam (Type u_3)} {β : outParam (Type u_4)} {inst : FunLike F α β}
+    {inst_1 : SMul M β} {inst_2 : SMul M F} [self : IsSMulApply M F] (f : F) (n : M) (x : α), (n • f) x = n • f x
+instead of
+  ∀ {R : Type u_1} {A : Type u_2} {M : Type u_4} [inst : CommSemiring R] [inst_1 : CommSemiring A]
+    [inst_2 : AddCommMonoid M] [inst_3 : Algebra R A] [inst_4 : Module A M] [inst_5 : Module R M] (a : A) {S : Type u_5}
+    [inst_6 : Monoid S] [inst_7 : DistribMulAction S M] [inst_8 : SMulCommClass R S M] [inst_9 : SMulCommClass S A M]
+    (r : S) (D : Derivation R A M), (r • D) a = r • D a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+⚠ [18258/18286] Built H5.Symmetry (5.2s)
+warning: H5/Symmetry.lean:143:31: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18260/18286] Built H5.ProofA.Checkers (5.4s)
+warning: H5/ProofA/Checkers.lean:283:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: H5/ProofA/Checkers.lean:283:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [18262/18286] Built H5.ProofA.Certificates (3.9s)
+✔ [18264/18286] Built H5.Arrangement (5.2s)
+✔ [18266/18286] Built H5.ProofB.Universal (5.5s)
+✔ [18268/18286] Built H5.FreenessData (6.1s)
+✔ [18270/18286] Built H5.ProofA.Combinatorics (6.8s)
+⚠ [18272/18286] Built H5.Freeness (15s)
+warning: H5/Freeness.lean:81:79: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: H5/Freeness.lean:100:6: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [quot, quad, polyOfTerms, quotTerms0, quotTerms1, quotTerms2, quotTerms3, List.map_cons,
+    List.map_nil, List.sum_cons, List.sum_nil, Fin.sum_univ_succ, Fin.sum_univ_zero, thetaTbl, pairA, pairB,
+    Matrix.cons_val_zero, Matrix.cons_val_succ, Fin.succ_zero_eq_one, Fin.succ_one_eq_two, Fin.isValue]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H5/Freeness.lean:114:38: This simp argument is unused:
+  mul_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: H5/Freeness.lean:152:45: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [18274/18286] Built H5.Sanity (4.8s)
+warning: H5/Sanity.lean:50:63: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: H5/Sanity.lean:135:28: This simp argument is unused:
+  Fin.sum_univ_five
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H5.coef_coordIdx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [18276/18286] Built H5.ProofA.Main (4.7s)
+info: H5/ProofA/Main.lean:50:0: 'bez_question_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/ProofA/Main.lean:51:0: 'H5_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/ProofA/Main.lean:52:0: 'H5.not_isLatticeOfRegions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/ProofA/Main.lean:53:0: 'H5.isFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/ProofA/Main.lean:54:0: 'BEZ.saito_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/ProofA/Main.lean:55:0: 'BEZ.mem_logDerivations_iff_dvd_defPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/ProofA/Main.lean:56:0: 'BEZ.Arrangement.regionPoset_le_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/ProofA/Main.lean:57:0: 'Sanity.coordArr_isLatticeOfRegions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/ProofA/Main.lean:58:0: 'Sanity.partial0_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18278/18286] Built H5.ProofB.Main (4.7s)
+ℹ [18280/18286] Built H5.Main (4.1s)
+info: H5/Main.lean:39:0: bez_question_negative and bez_question_negative_universal have syntactically identical statements
+info: H5/Main.lean:40:0: H5_counterexample and H5_counterexample_universal have syntactically identical statements
+info: H5/Main.lean:45:0: 'bez_question_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:46:0: 'bez_question_negative_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:47:0: 'H5_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:48:0: 'H5_counterexample_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:50:0: 'H5.not_isLatticeOfRegions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:51:0: 'H5.Universal.not_isLatticeOfRegions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:52:0: 'H5.Universal.sector_obstructed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:53:0: 'H5.Universal.hyps_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:54:0: 'H5.Universal.exists_sorted_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:56:0: 'H5.isFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:57:0: 'BEZ.saito_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:58:0: 'BEZ.mem_logDerivations_iff_dvd_defPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:59:0: 'BEZ.Arrangement.regionPoset_le_antisymm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:60:0: 'Sanity.H5_chamber_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:61:0: 'Sanity.coordArr_isLatticeOfRegions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: H5/Main.lean:62:0: 'Sanity.partial0_not_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18282/18286] Built H5.Audit (7.8s)
+info: H5/Audit.lean:114:0: DEPENDENCY REPORT
+closure of bez_question_negative (first proof): 31549 constants in total, 31318 from Lean core / Batteries / Mathlib, 231 from this project
+closure of bez_question_negative_universal (second proof): 31458 constants in total, 31252 from Lean core / Batteries / Mathlib, 206 from this project
+project constants used by both proofs: 168
+project constants used only by the first proof: 63
+project constants used only by the second proof: 38
+CHECK PASSED: the second proof uses no constant of the modules H5.ProofA.* (no certificate, no sector certificate, no no-join certificate, no checker)
+CHECK PASSED: the first proof uses no constant of the modules H5.ProofB.*
+
+== SHARED project constants (used by both final theorems) ===
+  [H5.Arrangement] 14 constants (10 non-auxiliary):
+    H5.L_ne_zero
+    H5.L_single
+    H5.arrangement
+    H5.coef_ne_zero
+    H5.coef_not_proportional
+    H5.isEssential
+    H5.ker_L_injective
+    H5.presentation
+    H5.presentation.match_5
+    H5.presentation.match_7
+  [H5.Defs] 26 constants (18 non-auxiliary):
+    BEZ.Arrangement
+    BEZ.IsLinearHyperplane
+    BEZ.Poly
+    BEZ.Separates
+    BEZ.Vec
+    BEZ.linPoly
+    BEZ.Arrangement.Chamber
+    BEZ.Arrangement.IsChamber
+    BEZ.Arrangement.IsEssential
+    BEZ.Arrangement.IsFree
+    BEZ.Arrangement.IsLatticeOfRegions
+    BEZ.Arrangement.RegionPoset
+    BEZ.Arrangement.complement
+    BEZ.Arrangement.hyps
+    BEZ.Arrangement.instPreorderRegionPoset
+    BEZ.Arrangement.logDerivations
+    BEZ.Arrangement.mk
+    BEZ.Arrangement.sepSet
+  [H5.Forms] 20 constants (17 non-auxiliary):
+    H5.Generic
+    H5.GenericZ
+    H5.L
+    H5.L_apply
+    H5.LeB
+    H5.Obstructed
+    H5.SepI
+    H5.SortedPos
+    H5.coef
+    H5.dotR
+    H5.dotR_eq_sum
+    H5.dotR_toR
+    H5.dotZ
+    H5.generic_toR
+    H5.instDecidableGenericZ
+    H5.sgnZ
+    H5.toR
+  [H5.Freeness] 39 constants (33 non-auxiliary):
+    H5.base_identity
+    H5.comp
+    H5.comp_0
+    H5.comp_1
+    H5.comp_2
+    H5.comp_3
+    H5.comp_4
+    H5.det_theta_ne_zero
+    H5.euler
+    H5.evalMat_det_ne_zero
+    H5.evalMat_mul_evalAdj
+    H5.eval_derivMatrix
+    H5.isFree
+    H5.linPoly_L
+    H5.quad
+    H5.quot
+    H5.signSubst
+    H5.signSubst_X
+    H5.signSubst_X_sq
+    H5.signSubst_quad
+    H5.signed_dvd
+    H5.theta
+    H5.theta_four_X
+    H5.theta_mem
+    H5.theta_one_X
+    H5.theta_succ_X
+    H5.theta_three_X
+    H5.theta_two_X
+    H5.theta_zero_X
+    H5.totalDegree_comp
+    H5.totalDegree_det_theta
+    H5.totalDegree_intCast
+    H5.totalDegree_quad
+  [H5.FreenessData] 12 constants (11 non-auxiliary):
+    H5.evalAdj
+    H5.evalDet
+    H5.evalMat
+    H5.pairA
+    H5.pairB
+    H5.polyOfTerms
+    H5.quotTerms0
+    H5.quotTerms1
+    H5.quotTerms2
+    H5.quotTerms3
+    H5.thetaTbl
+  [H5.Saito] 19 constants (18 non-auxiliary):
+    BEZ.coeff_linPoly
+    BEZ.derivMatrix
+    BEZ.deriv_C_mul
+    BEZ.deriv_linPoly
+    BEZ.deriv_sum_apply
+    BEZ.exists_apply_single_ne
+    BEZ.irreducible_linPoly
+    BEZ.ker_eq_of_associated
+    BEZ.linPoly_dvd_det
+    BEZ.linPoly_ne_zero
+    BEZ.linPoly_smul
+    BEZ.mem_logDerivations_of_presentation
+    BEZ.prime_linPoly
+    BEZ.prod_linPoly_dvd
+    BEZ.saito_free
+    BEZ.totalDegree_det_le
+    BEZ.totalDegree_linPoly
+    BEZ.totalDegree_prod_linPoly
+  [H5.Sanity] 1 constants (1 non-auxiliary):
+    Sanity.H5_chamber_nonempty
+  [H5.SignCells] 18 constants (18 non-auxiliary):
+    BEZ.Presentation
+    BEZ.cell
+    BEZ.cell_subset
+    BEZ.connectedComponentIn_eq_cell
+    BEZ.convex_cell
+    BEZ.dual_eq_smul_of_ker_eq
+    BEZ.self_mem_cell
+    BEZ.Presentation.complement_eq
+    BEZ.Presentation.form
+    BEZ.Presentation.form_ne
+    BEZ.Presentation.isChamber_iff
+    BEZ.Presentation.ker_injective
+    BEZ.Presentation.mem_complement_iff
+    BEZ.Presentation.mem_hyps
+    BEZ.Presentation.mem_sepSet_iff
+    BEZ.Presentation.mk
+    BEZ.Presentation.sepSet_subset_iff
+    BEZ.Presentation.separates_cell_iff
+  [H5.Symmetry] 19 constants (17 non-auxiliary):
+    H5.IsSign
+    H5.IsSymm
+    H5.L_coordIdx
+    H5.coef_cases
+    H5.coef_coordIdx
+    H5.coordIdx
+    H5.exists_row_of_bools
+    H5.exists_row_of_sign
+    H5.exists_sp_sorted
+    H5.generic_of_symm
+    H5.isSign_comp
+    H5.isSymm_sp
+    H5.leB_of_symm
+    H5.obstructed_of_symm
+    H5.sp
+    H5.sp_inv_sp
+    H5.sp_sp_inv
+
+== project constants used ONLY by the first proof ===
+  [H5.Forms] 7 constants (6 non-auxiliary):
+    H5.LeZ
+    H5.SepZ
+    H5.instDecidableLeZ
+    H5.instDecidableSepZ
+    H5.leB_toR
+    H5.sepI_toR
+  [H5.ProofA.Certificates] 4 constants (3 non-auxiliary):
+    H5.noJoinCerts
+    H5.sectorCerts
+    H5.vary
+  [H5.ProofA.Checkers] 45 constants (38 non-auxiliary):
+    H5.BaseOK
+    H5.NoJoinCert
+    H5.SectorCertValid
+    H5.SectorValid
+    H5.SuffixNonneg
+    H5.SuffixNonpos
+    H5.dep_sum_eq
+    H5.dotR_abel
+    H5.dotR_nonneg_of_suffix
+    H5.dotR_nonpos_of_suffix
+    H5.gapRow
+    H5.instDecidableBaseOK
+    H5.instDecidableSectorCertValid
+    H5.instDecidableSectorValid
+    H5.instDecidableSuffixNonneg
+    H5.instDecidableSuffixNonpos
+    H5.instDecidableValid
+    H5.obstructed_congr
+    H5.patOf
+    H5.patZ
+    H5.sectorRow
+    H5.sectorRow_val
+    H5.sector_sound
+    H5.sector_sum_eq
+    H5.sepI_congr
+    H5.sign_aux1
+    H5.sign_aux2
+    H5.sum_pos_of_nonneg_of_mem
+    H5.NoJoinCert.Valid
+    H5.NoJoinCert.b
+    H5.NoJoinCert.dep
+    H5.NoJoinCert.mk
+    H5.NoJoinCert.obstructed
+    H5.NoJoinCert.p
+    H5.NoJoinCert.q
+    H5.NoJoinCert.u
+    H5.NoJoinCert.v
+    H5.gapRow.match_1
+  [H5.ProofA.Combinatorics] 6 constants (4 non-auxiliary):
+    H5.noJoinCerts_valid
+    H5.not_isLatticeOfRegions
+    H5.obstructed_of_generic
+    H5.sector_valid
+  [H5.ProofA.Main] 1 constants (1 non-auxiliary):
+    bez_question_negative
+
+== project constants used ONLY by the second proof ===
+  [H5.ProofB.Main] 1 constants (1 non-auxiliary):
+    bez_question_negative_universal
+  [H5.ProofB.Universal] 37 constants (34 non-auxiliary):
+    H5.Universal.SameSignOffX
+    H5.Universal.alpha
+    H5.Universal.alphaCoef
+    H5.Universal.alphaCoef_eq
+    H5.Universal.alpha_apply
+    H5.Universal.alpha_eq_smul
+    H5.Universal.alpha_identity
+    H5.Universal.alpha_mul_alpha
+    H5.Universal.alpha_ne_zero
+    H5.Universal.alpha_pos
+    H5.Universal.alpha_toR
+    H5.Universal.formOf
+    H5.Universal.idx
+    H5.Universal.instDecidableSameSignOffX
+    H5.Universal.leB_witness
+    H5.Universal.le_pu
+    H5.Universal.le_pv
+    H5.Universal.le_qu
+    H5.Universal.le_qv
+    H5.Universal.neg_of_neg_of_same_sign
+    H5.Universal.not_isLatticeOfRegions
+    H5.Universal.not_isLatticeOfRegions_of_obstructed
+    H5.Universal.obstructed_of_generic
+    H5.Universal.same_sign_off_X
+    H5.Universal.sector_obstructed
+    H5.Universal.sepI_local
+    H5.Universal.sgn
+    H5.Universal.sgn_mul_self
+    H5.Universal.sgn_ne_zero
+    H5.Universal.witnesses_generic
+    H5.Universal.wp
+    H5.Universal.wq
+    H5.Universal.wu
+    H5.Universal.wv
+✔ [18284/18286] Built H5 (4.3s)
+Build completed successfully (18286 jobs).

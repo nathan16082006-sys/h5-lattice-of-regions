@@ -1,0 +1,8 @@
+[PASS Step 0] H_5 constructed: 21 pairwise distinct linear hyperplanes, essential of rank 5.
+[PASS Step 1] Full B_5 symmetry verified on all 3840 signed coordinate permutations.
+[PASS Step 2] Localization (H_5)_X has exactly 5 hyperplanes; all 5 forms strictly positive on 0 < x1 <= ... <= x5.
+[PASS Step 3] Basepoint x_0=(4,4,8,8,0) has outside margin 4 > 3 = ||delta||_1; all 4 witnesses p,q,u,v verified.
+[PASS Step 4] Separating-set inclusions and linear identity alpha_++ + alpha_-- = 2*y_5 = alpha_+- + alpha_-+ verified.
+
+ALL MINIMAL UNIVERSAL-PROOF CHECKS PASSED IN 0.069s (ZERO external data, ZERO enumeration)!
+exit=0
